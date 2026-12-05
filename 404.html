@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>트릭컬 사도 가이드 — 주소가 바뀌었어요</title>
+<meta name="robots" content="noindex">
+<link rel="canonical" href="https://mediate1082.github.io/trickcal-guide/">
+<script>
+/* 옛 주소(…/Trickal-Revive-Skill-Guide-Beta-0.8/…) → 새 주소(…/trickcal-guide/…).
+   하위 경로 · 쿼리 · 해시(#머피 등)를 그대로 붙여 즉시 넘긴다. replace 라 뒤로 가기에 옛 주소가 안 남는다.
+   ⚠ index.html 과 404.html 은 같은 내용이다 — 하나를 고치면 둘 다 */
+(function () {
+    var OLD = '/Trickal-Revive-Skill-Guide-Beta-0.8';
+    var NEW = 'https://mediate1082.github.io/trickcal-guide';
+    var p = location.pathname, rest = '/';
+    if (p.toLowerCase().indexOf(OLD.toLowerCase()) === 0) rest = p.slice(OLD.length) || '/';
+    location.replace(NEW + rest + location.search + location.hash);
+})();
+</script>
+<noscript><meta http-equiv="refresh" content="0; url=https://mediate1082.github.io/trickcal-guide/"></noscript>
+</head>
+<body style="font-family:sans-serif;padding:40px;text-align:center">
+<p>트릭컬 사도 가이드의 주소가 바뀌었어요.</p>
+<p><a href="https://mediate1082.github.io/trickcal-guide/">새 주소로 이동 →</a></p>
+</body>
+</html>
